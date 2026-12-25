@@ -1,0 +1,5 @@
+/* le dessin du thème, sorti de NeoDex (styles.css) en 3.6.1 */
+[data-style=hud] body{--barF:rgb(0,10,14)}
+[data-style=hud] body::before{height:1px;background:rgba(var(--mgr),.6);box-shadow:0 0 8px rgba(var(--mgr),.5)}
+[data-style=hud] #start{background:transparent;color:var(--magenta);box-shadow:inset 0 0 0 1px rgba(var(--mgr),.6)}
+[data-style=hud] #start,[data-style=hud] #start.front{background:rgba(0,10,14,.9);color:var(--magenta)}

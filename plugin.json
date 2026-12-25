@@ -1,7 +1,7 @@
 {
   "id": "neodex.themehud",
   "name": "Thème Cockpit",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#c8fdff",
       "third": "#ff9f1c",
       "lift": 0.7,
-      "about": "L’affichage tête haute d’un vaisseau : coins de visée au lieu des cadres, lignes fines cyan, alertes orange."
+      "about": "L’affichage tête haute d’un vaisseau : coins de visée au lieu des cadres, lignes fines cyan, alertes orange.",
+      "css": "hud.css",
+      "taskbar": "hud-barre.css"
     }
   ]
 }
