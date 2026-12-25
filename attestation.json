@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themehud",
   "repo": "NDesumeur/neodex-plugin-theme-hud",
-  "version": "1.0.0",
-  "sha256": "582344924f6fa56d92ea15705b91c450506213c7f2ea1dd42efa95f704353dee",
-  "approvedAt": "2026-11-22T19:05:25.628Z",
+  "version": "1.1.0",
+  "sha256": "984164a4bb4454c7c3167ac1ff89974cc6d3eaa312ca88f4afd3ca684a88d042",
+  "approvedAt": "2026-12-25T02:28:41.757Z",
   "neobase": ">=4.1.0",
-  "signature": "9LoPE1egPCRtII+IxHEJ8FKOpJLVVNrlwRstlVZi0jWqGRZc+nYSoCk8derk3gDHHys3rObqwwuFMvyJxov3Ag=="
+  "signature": "EzEGsun1OA9a1UN2NOhibMw594X/KLBgMd6Kr2nJyXW/QjctgewPyDYIrd8jttMzCG3M60qUoS7MzBWcy4Q3Dg=="
 }
